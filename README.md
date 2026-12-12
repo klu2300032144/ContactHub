@@ -183,6 +183,8 @@ The Code0 VS Code extension was used with GitHub Copilot to understand and impro
 
 **Outcome:** Improved understanding of the application architecture and identified potential improvements.
 
+![Code0 Architecture Analysis](code0-architecture.webp)
+
 ### Activity 2: Backend API Security Review
 
 **Task:** Review the contact update API for security issues.
@@ -193,6 +195,8 @@ The Code0 VS Code extension was used with GitHub Copilot to understand and impro
 
 **Outcome:** Identified a potential contact ownership modification vulnerability and received a secure allowed-fields recommendation.
 
+![Code0 Security Review](code0-security-review.webp)
+
 ### Activity 3: Implementing the Security Fix
 
 **Task:** Improve validation and security in the contact update API.
@@ -202,6 +206,10 @@ The Code0 VS Code extension was used with GitHub Copilot to understand and impro
 **Independent verification:** Reviewed the generated changes and ran `node --check` and `git diff --check`. Both passed. Manually checked the application workflows after restoring the MongoDB connection.
 
 **Outcome:** Improved backend update validation and error handling without modifying the frontend or database schema.
+
+![Code0 Implementation Result](code0-implementation-result.webp)
+
+![Code0 Change Approval](code0-change-approval.webp)
 
 ## 9. Known Limitations and Future Improvements
 
