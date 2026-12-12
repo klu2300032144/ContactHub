@@ -251,6 +251,19 @@ The Code0 VS Code extension was used with GitHub Copilot to understand and impro
 ### Profile Updated
 ![Profile Updated](09-profile-updated.png)
 
+## 12. MongoDB Database Evidence
+
+ContactHub uses MongoDB Atlas to store user accounts
+and contact information.
+
+### Contacts Collection
+
+![MongoDB Contacts](10-mongodb-contacts.png)
+
+### Users Collection
+
+![MongoDB Users](11-mongodb-users.png)
+
 **Developed as a MERN Stack Technical Assessment Project.**
 
 GitHub Repository: https://github.com/klu2300032144/ContactHub
