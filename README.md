@@ -214,6 +214,35 @@ The Code0 VS Code extension was used with GitHub Copilot to understand and impro
 
 ## 10. Author
 
+## 11. Application Screenshots
+
+### Welcome Page
+![Welcome Page](01-welcome.png)
+
+### User Registration
+![Registration](02-register.png)
+
+### Dashboard - Sample Account
+![Dashboard](03-dashboard-vidya.png)
+
+### Dashboard - Bhagya Sri Account
+![Dashboard](04-dashboard-bhagya.png)
+
+### Add Contact
+![Add Contact](05-add-contact.png)
+
+### Contact List
+![Contact List](06-contact-list.png)
+
+### Contact Search
+![Contact Search](07-contact-search.png)
+
+### Profile Settings
+![Profile Settings](08-profile-settings.png)
+
+### Profile Updated
+![Profile Updated](09-profile-updated.png)
+
 **Developed as a MERN Stack Technical Assessment Project.**
 
 GitHub Repository: https://github.com/klu2300032144/ContactHub
